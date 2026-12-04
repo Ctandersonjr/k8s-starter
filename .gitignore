@@ -8,3 +8,4 @@ __pycache__
 .python-version
 .mypy_cache
 lib/
+k8s
